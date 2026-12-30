@@ -1,0 +1,9 @@
+{
+  "api_version": 3,
+  "id": "quill-custom.better-hotkey",
+  "name": "BetterHotKey",
+  "version": "1.0.0",
+  "description": "Avatar chooser for Ctrl+Tab / Ctrl+Shift+Tab. Right-click a chat to pin it in your local switcher favorites.",
+  "permissions": ["recent_switcher"],
+  "contributions": ["avatar_recent_switcher"]
+}

@@ -1,0 +1,14 @@
+{
+  "api_version": 2,
+  "id": "quill-custom.folder-workspace",
+  "name": "Folder Workspace",
+  "version": "1.0.0",
+  "description": "Switch between focused and full chat-list views; quickly access folder settings and downloads.",
+  "permissions": ["folder_tab", "local_navigation"],
+  "commands": [
+    {"id": "focus", "title": "Focus folders", "shortcut_slot": 1, "actions": ["hide_all_chats_tab"]},
+    {"id": "all", "title": "Show all chats", "shortcut_slot": 2, "actions": ["show_all_chats_tab"]},
+    {"id": "manage", "title": "Focus and manage folders", "actions": ["hide_all_chats_tab", "open_folders_settings"]},
+    {"id": "downloads", "title": "Downloads", "actions": ["open_downloads"]}
+  ]
+}

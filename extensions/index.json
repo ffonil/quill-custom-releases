@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "quill-custom.better-hotkey",
+      "version": "1.0.0",
+      "api_version": 3,
+      "name": "BetterHotKey",
+      "description": "Avatar chooser for Ctrl+Tab / Ctrl+Shift+Tab. Right-click a chat to pin it in your local switcher favorites.",
+      "size": 323,
+      "sha256": "e28085a8fbb850a62cd5c91122313aac233fc1f78b00a6337509f87300ab9574"
+    },
+    {
+      "id": "quill-custom.folder-workspace",
+      "version": "1.0.0",
+      "api_version": 2,
+      "name": "Folder Workspace",
+      "description": "Switch between focused and full chat-list views; quickly access folder settings and downloads.",
+      "size": 704,
+      "sha256": "a90db7ad3c9e8a4acec1b6b35322a6654ae3f963e20c2e52aeb5b4358bef7d95"
+    }
+  ]
+}
